@@ -5,3 +5,4 @@ __pycache__/
 mitbih_database/
 data/
 src/
+models/
